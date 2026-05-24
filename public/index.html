@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#3b66ff" />
+    <meta
+      name="description"
+      content="TaskFlow — the modern project & task management platform for ambitious teams. Plan, track and ship work with beautifully designed boards, real-time collaboration and powerful analytics."
+    />
+    <meta property="og:title" content="TaskFlow — Plan, track, and ship great work" />
+    <meta property="og:description" content="The modern project & task management platform for ambitious teams." />
+    <meta property="og:type" content="website" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon.svg" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <title>TaskFlow — Plan, track, and ship great work</title>
+    <style>
+      html { background: #0a0d1a; }
+      .app-loader {
+        position: fixed; inset: 0; display: grid; place-items: center;
+        background: radial-gradient(60% 60% at 50% 40%, #1f2538 0%, #0a0d1a 100%);
+        color: #e6eaf5; font-family: Inter, system-ui, sans-serif;
+      }
+      .app-loader__dot {
+        width: 14px; height: 14px; border-radius: 50%;
+        background: linear-gradient(135deg, #3b66ff, #7b3bff);
+        box-shadow: 0 0 32px rgba(59,102,255,0.6);
+        animation: tfpulse 1.2s ease-in-out infinite;
+      }
+      @keyframes tfpulse {
+        0%, 100% { transform: scale(0.85); opacity: 0.7; }
+        50% { transform: scale(1.1); opacity: 1; }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run TaskFlow.</noscript>
+    <div id="root">
+      <div class="app-loader"><div class="app-loader__dot"></div></div>
+    </div>
+  </body>
+</html>

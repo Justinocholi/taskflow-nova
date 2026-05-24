@@ -1,0 +1,11 @@
+{
+  "short_name": "TaskFlow",
+  "name": "TaskFlow — Project & Task Management",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3b66ff",
+  "background_color": "#0a0d1a"
+}
